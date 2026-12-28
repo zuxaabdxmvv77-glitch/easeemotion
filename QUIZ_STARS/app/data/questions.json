@@ -1,0 +1,8 @@
+[
+ {"id":1,"category":"Geography","image":"https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=1000","question":"Bu qaysi shahar?","options":["London","Paris","Rome","Madrid"],"correct_index":0,"explanation":"Rasmda London manzarasi."},
+ {"id":2,"category":"Landmarks","image":"https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=1000","question":"Eyfel minorasi qaysi shaharda?","options":["Berlin","Paris","Vienna","Lisbon"],"correct_index":1,"explanation":"Eyfel minorasi Parijda joylashgan."},
+ {"id":3,"category":"Nature","image":"https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1000","question":"Rasmda qanday manzara?","options":["Cho‘l","Tog‘ va vodiy","Shahar","Okean"],"correct_index":1,"explanation":"Bu tog‘li manzara."},
+ {"id":4,"category":"Animals","image":"https://images.unsplash.com/photo-1552053831-71594a27632d?w=1000","question":"Bu qaysi hayvon?","options":["Bo‘ri","Tulki","It","Sher"],"correct_index":2,"explanation":"Rasmda it tasvirlangan."},
+ {"id":5,"category":"Space","image":"https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=1000","question":"Quyoshga eng yaqin sayyora qaysi?","options":["Yer","Mars","Merkuriy","Yupiter"],"correct_index":2,"explanation":"Merkuriy Quyoshga eng yaqin sayyora."},
+ {"id":6,"category":"Food","image":"https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1000","question":"Rasmda qanday taom?","options":["Salat","Pitsa","Sho‘rva","Non"],"correct_index":0,"explanation":"Bu salat."}
+]

@@ -1,0 +1,9 @@
+.env
+QUIZ_STARS/.env
+*.db
+*.db-shm
+*.db-wal
+*.sqlite3
+__pycache__/
+.venv/
+.vscode/
