@@ -43,3 +43,4 @@ Yoki konsolda:
 ```bash
 python main.py
 ```
+# easeemotion
